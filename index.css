@@ -1,0 +1,77 @@
+body {
+    margin: 0;
+}
+
+.wrapper {
+    background: #1B244A; 
+    max-width: 580px;
+    height: 450px;
+    margin: auto;
+    margin-top: 40px;
+    padding-top: 60px
+}
+
+.container {
+    position: relative;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    color: #ffffff;
+}
+
+.score-card {
+    text-align: center;
+}
+
+.score-card__header h3 {
+    font-size: 2.5rem;
+    margin-bottom: 21px;
+    margin-top: 0;
+}
+
+.score-card__results {
+    background: #000000;
+    color: #F94F6D;
+    font-family: 'Cursed Timer ULiL', sans-serif;
+    font-size: 5.625rem;
+    margin-bottom: 26px;
+    line-height: 126px;
+    max-height: 150px;
+    padding: 0 24px;
+    padding-top: 10px;
+}
+
+.score-card__buttons {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.score-card__buttons button {
+    font-family: 'Cursed Timer ULiL', sans-serif;
+    border: 1px solid #9AABD8;
+    background-color: transparent;
+    width: 45px;
+    height: 45px;
+    font-size: 1.125rem;
+    color: #9AABD8;
+    border-radius: 6px;
+}
+
+.score-reset {
+    
+}
+
+.score-reset button {
+    background: #ffffff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    display: block;
+    margin: 50px auto;
+    margin-bottom: 0;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+}
+

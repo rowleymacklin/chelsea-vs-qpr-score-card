@@ -1,0 +1,38 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="index.css">
+        <link href="https://fonts.cdnfonts.com/css/cursed-timer-ulil" rel="stylesheet">
+    </head>
+    <body>
+        <div class="wrapper">
+            <div class="container">
+                <div class="score-card">
+                    <div class="score-card__header">
+                        <h3>CHELSEA</h3>
+                    </div>
+                    <div id="home-el" class="score-card__results">0</div>  
+                    <div class="score-card__buttons">
+                        <button id="homeButtonAddOne" onClick="increaseHomeScoreOne()">+1</button>
+                        <button id="homeButtonAddTwo" onClick="increaseHomeScoreTwo()">+2</button>
+                        <button id="homeButtonAddThree" onClick="increaseHomeScoreThree()">+3</button>
+                    </div>                              
+                </div>
+                <div class="score-card">
+                    <div class="score-card__header">
+                        <h3>Q.P.R</h3>
+                    </div>                
+                    <div id="away-el" class="score-card__results">45</div>     
+                    <div class="score-card__buttons">
+                        <button id="awayButtonAddOne" onClick="increaseAwayScoreOne()">+1</button>
+                        <button id="awayButtonAddTwo" onClick="increaseAwayScoreTwo()">+2</button>
+                        <button id="awayButtonAddThree" onClick="increaseAwayScoreThree()">+3</button>
+                    </div>                               
+                </div>          
+            </div>
+            <div class="score-reset">
+                <button id="reset-scores" onClick="resetAllTheScores()">Reset Scores</div>
+            </div>  
+        </div>
+        <script src="index.js"></script>
+    </body>
+</html>
